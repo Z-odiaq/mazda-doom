@@ -50,7 +50,8 @@ Put an empty file named `UNINSTALL` on the same USB stick and plug it in, or run
 
 <img width="1044" height="681" alt="image" src="https://github.com/user-attachments/assets/72ad2a70-5bcb-46ad-a32d-4b7c2e927fa7" />
 
-<img width="800" height="450" alt="image" src="https://github.com/user-attachments/assets/ef74014d-031d-4f0a-a80c-14901292f6cc" />
+<img width="800" height="450" alt="453296e6-8370-4467-8310-8d69385d9735" src="https://github.com/user-attachments/assets/7eb6f54f-ffcb-4fe3-afe6-fdf49b2a2848" />
+
 
 ## Credits and license
 

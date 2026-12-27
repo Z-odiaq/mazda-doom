@@ -31,7 +31,7 @@ If the car has no loader for extra apps, the installer adds the one from MZD-AIO
 
 ## Known limits
 
-- There is no sound while the radio plays. The car mutes its other sound inputs then.
+- There is an issue with sounds.
 - The game closes when the car moves, but it cannot detect reverse gear. Close it before you reverse, because it might cover the backup camera.
 
 ## Remove it
@@ -41,6 +41,15 @@ Put an empty file named `UNINSTALL` on the same USB stick and plug it in, or run
 ## Building
 
 `src/build.sh car doom-car` builds the program with Zig (`pip install ziglang`). `src/buttons.py` draws the touch buttons.
+
+##Screenshots
+<img width="1034" height="597" alt="image" src="https://github.com/user-attachments/assets/dcd4d85e-f364-4c23-9f0f-1872f9806fa3" />
+
+<img width="1064" height="741" alt="image" src="https://github.com/user-attachments/assets/97f93cf3-743f-41d9-97c1-fea9a49216a6" />
+
+<img width="1044" height="681" alt="image" src="https://github.com/user-attachments/assets/72ad2a70-5bcb-46ad-a32d-4b7c2e927fa7" />
+
+<img width="800" height="450" alt="image" src="https://github.com/user-attachments/assets/ef74014d-031d-4f0a-a80c-14901292f6cc" />
 
 ## Credits and license
 

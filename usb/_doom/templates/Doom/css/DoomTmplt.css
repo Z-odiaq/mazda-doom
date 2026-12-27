@@ -1,0 +1,7 @@
+.DoomTmplt { font-family: "Tipperary", "Arial", "Helvetica", sans-serif; color: #fff; }
+.DoomTmplt .dmPanel { position: absolute; top: 6px; left: 20px; width: 690px; text-align: left; }
+.DoomTmplt .dmHead { font-size: 32px; line-height: 42px; height: 42px; }
+.DoomTmplt .dmHint { font-size: 20px; line-height: 26px; height: 32px; color: #c8c8c8; }
+.DoomTmplt .dmRow { font-size: 20px; line-height: 36px; height: 36px; border-top: 1px solid #444; white-space: nowrap; overflow: hidden; }
+.DoomTmplt .dmRow span { display: inline-block; width: 170px; color: #a8a8a8; }
+.DoomTmplt .dmBtn { width: 300px; height: 64px; line-height: 64px; margin-top: 16px; text-align: center; font-size: 28px; border: 2px solid #e03030; background: #501010; cursor: pointer; }

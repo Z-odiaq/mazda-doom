@@ -42,7 +42,8 @@ Put an empty file named `UNINSTALL` on the same USB stick and plug it in, or run
 
 `src/build.sh car doom-car` builds the program with Zig (`pip install ziglang`). `src/buttons.py` draws the touch buttons.
 
-##Screenshots
+## Screenshots
+
 <img width="1034" height="597" alt="image" src="https://github.com/user-attachments/assets/dcd4d85e-f364-4c23-9f0f-1872f9806fa3" />
 
 <img width="1064" height="741" alt="image" src="https://github.com/user-attachments/assets/97f93cf3-743f-41d9-97c1-fea9a49216a6" />

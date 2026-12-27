@@ -54,7 +54,7 @@ Put an empty file named `UNINSTALL` on the same USB stick and plug it in, or run
 
 
 ## Credits and license
-
+- Claude ai
 - [doomgeneric](https://github.com/ozkl/doomgeneric) and [Chocolate Doom](https://github.com/chocolate-doom/chocolate-doom) (GPL-2.0), based on id Software's source code. The music chip emulator is Nuked OPL3 by Alexey Khokholov.
 - `doom1.wad` is id Software's shareware file, version 1.9, unchanged. It is not under the GPL.
 - [websocketd](https://github.com/joewalnes/websocketd) by Joe Walnes (BSD-2-Clause).
